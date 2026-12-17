@@ -3,7 +3,7 @@
 [[toc]]
 
 ## Start Shizuku
-
+adb shell /data/app/~~NFxp-Q0qcYrasQNJ1BuV9Q==/moe.shizuku.privileged.api-LqPt1UTwavKKwwgoYfSoJQ==/lib/arm64/libshizuku.so
 Shizuku supports startup in the following three ways.
 
 ::: tip If you are using GrapheneOS
